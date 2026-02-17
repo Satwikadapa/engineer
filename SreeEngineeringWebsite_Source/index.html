@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SREE INFRA - Industrial Contracting & Manufacturing Services</title>
+    <meta name="description" content="SREE INFRA provides comprehensive industrial solutions including fabrication, erection, underground piping, sand blasting, and painting services. ISO certified with 5+ years of experience." />
+    <meta name="keywords" content="industrial fabrication, steel erection, underground piping, sand blasting, industrial painting, manufacturing services, ISO certified" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Update meta description with dynamic years of experience
+      (function() {
+        const startYear = 2020;
+        const currentYear = new Date().getFullYear();
+        const yearsOfExperience = currentYear - startYear;
+        const metaDescription = document.querySelector('meta[name="description"]');
+        if (metaDescription) {
+          metaDescription.setAttribute('content', 
+            `SREE INFRA provides comprehensive industrial solutions including fabrication, erection, underground piping, sand blasting, and painting services. ISO certified with ${yearsOfExperience}+ years of experience.`
+          );
+        }
+      })();
+    </script>
+  </body>
+</html>
